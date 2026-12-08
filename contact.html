@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Thrall Interactive</title>
+    <meta name="description" content="Contact Thrall Interactive: email, apps and privacy policy.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            /* Colors extracted from the pixel art image */
+            --bg-dark: #2d1b2a;
+            --bg-wood: #5e3643;
+            --text-cream: #f4ecd0;
+            --accent-gold: #ffcc00;
+            --accent-orange: #ff6600;
+            --border-color: #1a0f16;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-cream);
+            font-family: 'VT323', monospace;
+            font-size: 1.2rem;
+            line-height: 1.5;
+            image-rendering: pixelated;
+        }
+
+        h1, h2, h3, .pixel-button {
+            font-family: 'Press Start 2P', cursive;
+            text-transform: uppercase;
+            line-height: 1.4;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header / Hero Section Modified */
+        header {
+            text-align: center;
+            padding: 0; /* Removed padding to let image hit edges */
+            border-bottom: 4px solid var(--border-color);
+            background-color: var(--bg-dark);
+        }
+
+        .main-visual {
+            width: 100%;      /* Full width */
+            height: 500px;    /* Fixed height as requested */
+            object-fit: cover; /* Ensures image fills area without distorting */
+            display: block;
+            border-bottom: 4px solid var(--border-color);
+        }
+
+        .header-content {
+            padding: 3rem 0; /* Spacing for text below the banner image */
+        }
+
+        h1.studio-title {
+            font-size: 2.5rem;
+            color: var(--accent-gold);
+            text-shadow: 3px 3px 0px var(--accent-orange), 5px 5px 0px var(--border-color);
+            margin-bottom: 1rem;
+        }
+
+        p.tagline {
+            font-size: 1.5rem;
+            color: var(--text-cream);
+        }
+
+        /* Content Sections Style */
+        section {
+            padding: 4rem 0;
+            border-bottom: 4px solid var(--border-color);
+        }
+
+        section:nth-child(even) {
+             background-color: var(--bg-wood);
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+            margin-bottom: 2rem;
+            text-align: center;
+            text-shadow: 2px 2px 0px var(--border-color);
+        }
+
+        .content-box {
+            background-color: rgba(0,0,0,0.3);
+            border: 4px solid var(--border-color);
+            padding: 2rem;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 0;
+            font-size: 1rem;
+            color: #888;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-visual { height: 300px; } /* Smaller height on mobile */
+            h1.studio-title { font-size: 1.8rem; }
+            p.tagline { font-size: 1.2rem; }
+            .grid-2 { grid-template-columns: 1fr; }
+        }
+    </style>
+    <style>
+        a { color: var(--accent-gold); }
+        .contact-line { font-size: 1.6rem; margin: 0.5rem 0 1.5rem; word-break: break-all; }
+        .label { color: var(--accent-orange); font-family: 'Press Start 2P', cursive; font-size: 0.8rem; text-transform: uppercase; }
+        .content-box + .content-box { margin-top: 2rem; }
+        h3 { color: var(--accent-gold); margin-bottom: 1rem; font-size: 1rem; }
+        .top-link { display: inline-block; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <section id="contact">
+        <div class="container">
+            <h1 class="section-title">Contact Us</h1>
+            <div class="content-box">
+                <p class="label">Email</p>
+                <p class="contact-line"><a href="mailto:thrall.interactive@gmail.com">thrall.interactive@gmail.com</a></p>
+                <p class="label">Developer</p>
+                <p class="contact-line">Thrall Interactive</p>
+                <p>For questions, bug reports, feedback or content removal requests about any of our apps, please email us. We usually reply within a few business days.</p>
+            </div>
+            <div class="content-box" id="rage-times">
+                <h3>Rage Times: Infuriating News</h3>
+                <p>Rage Times (스트레쑤 뉴스 / ムカつく新聞 / 气噗噗新闻) is a news aggregator app. It collects headlines from many news publishers several times a day and shows the original publisher on every story. Tapping a story opens the original article. Copyright in each article belongs to its publisher.</p>
+                <br>
+                <p>Publishers who want their content removed, and readers who want to report an error, can contact us at <a href="mailto:thrall.interactive@gmail.com">thrall.interactive@gmail.com</a>.</p>
+            </div>
+            <div class="content-box">
+                <h3>Privacy</h3>
+                <p><a href="privacy-policy.en.html">Privacy Policy</a></p>
+            </div>
+            <a class="top-link" href="index.html">&larr; Back to Thrall Interactive</a>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Thrall Interactive. All rights reserved.</p>
+            <p><a href="contact.html">Contact Us</a> &middot; <a href="privacy-policy.en.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+</body>
+</html>
